@@ -96,6 +96,10 @@ See `images/README.md` for complete optimization guide including online tools.
 
 Feel free to contribute by adding new flower types or improving existing documentation.
 
+## Deployment
+
+GitHub Pages is built and deployed by `.github/workflows/pages.yml`. In the repository's Pages settings, set the build and deployment source to **GitHub Actions**.
+
 ## License
 
 This project is licensed under the MIT License.
